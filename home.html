@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eboo – Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Home header tweaks */
+    #homeHeader { justify-content: space-between; padding: 16px 22px; }
+    #homeHeader h1 {
+      position: absolute;
+      left: 50%; transform: translateX(-50%);
+    }
+
+    /* Greeting strip */
+    .greeting {
+      padding: 14px 18px 4px;
+      font-size: 13px;
+      color: var(--muted);
+      background: var(--bg-gradient);
+      flex-shrink: 0;
+    }
+    .greeting strong { color: var(--text); font-size: 15px; }
+  </style>
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- Header -->
+  <div class="header" id="homeHeader">
+    <a href="search.html" class="icon-left" style="font-size:19px;" title="Search">&#128269;</a>
+    <span class="logo-icon">🎓</span>
+    <h1>Eboo</h1>
+    <button class="icon-right" id="sidebarOpen" title="Profile">&#128100;</button>
+  </div>
+
+  <!-- Filter tabs -->
+  <div class="filter-tabs">
+    <button class="tab-pill active">Progress</button>
+    <button class="tab-pill">Target</button>
+    <button class="tab-pill">Mentor</button>
+    <button class="tab-pill">Feedback</button>
+  </div>
+
+  <!-- Scrollable content -->
+  <div class="screen-body">
+
+    <div class="course-list">
+
+      <!-- Stats card -->
+      <div class="stats-card">
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--text);margin-bottom:4px;">Your Progress</div>
+          <div style="font-size:11px;color:var(--muted);">3 courses active</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:18px;">
+          <div class="stat-bars">
+            <div class="bar" style="height:26px;"></div>
+            <div class="bar" style="height:40px;"></div>
+            <div class="bar" style="height:56px;"></div>
+            <div class="bar" style="height:34px;"></div>
+          </div>
+          <div class="pie-chart"></div>
+        </div>
+      </div>
+
+      <!-- Course 1 -->
+      <div class="course-card">
+        <div class="course-thumb thumb-pink" style="position:relative;">
+          <span style="font-size:50px;">🧘</span>
+          <span class="course-badge badge-teal">Stress Booster</span>
+          <button class="bookmark-btn">🔖</button>
+        </div>
+        <div class="course-info">
+          <div class="course-title">Stress Management Skills</div>
+          <div class="course-meta">
+            <span>⏱ 30 min</span>
+            <span>📊 Intermediate</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course 2 -->
+      <div class="course-card">
+        <div class="course-thumb thumb-orange" style="position:relative;">
+          <span style="font-size:50px;">⏰</span>
+          <span class="course-badge badge-orange">Management</span>
+          <button class="bookmark-btn">🔖</button>
+        </div>
+        <div class="course-info">
+          <div class="course-title">Time Management</div>
+          <div class="course-meta">
+            <span>⏱ 30 min</span>
+            <span>📊 Intermediate</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course 3 -->
+      <div class="course-card">
+        <div class="course-thumb thumb-green" style="position:relative;">
+          <span style="font-size:50px;">💻</span>
+          <span class="course-badge badge-green">Online Education</span>
+          <button class="bookmark-btn">🔖</button>
+        </div>
+        <div class="course-info">
+          <div class="course-title">Focus while studying</div>
+          <div class="course-meta">
+            <span>⏱ 45 min</span>
+            <span>📊 Beginner</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course 4 -->
+      <div class="course-card">
+        <div class="course-thumb thumb-blue" style="position:relative;">
+          <span style="font-size:50px;">📐</span>
+          <button class="bookmark-btn">🔖</button>
+        </div>
+        <div class="course-info">
+          <div class="course-title">Calculus</div>
+          <div class="course-meta">
+            <span>⏱ 30 min</span>
+            <span>📊 Intermediate</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── SIDEBAR OVERLAY ── -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- ── SIDEBAR ── -->
+  <div class="sidebar" id="sidebar">
+
+    <div class="sidebar-user">
+      <div class="user-avatar">👤</div>
+      <div>
+        <div class="user-name">
+          Faiyaz
+          <span class="student-badge">Student</span>
+        </div>
+        <div class="user-email">faiyaz@mail.com</div>
+      </div>
+    </div>
+
+    <a href="#" class="sidebar-item">
+      <span class="si-icon">⚙️</span> Profile Settings
+    </a>
+    <a href="#" class="sidebar-item">
+      <span class="si-icon">❓</span> Help Center
+    </a>
+    <a href="#" class="sidebar-item" id="darkModeToggle">
+      <span class="si-icon">🌙</span> Dark Mode
+    </a>
+    <a href="#" class="sidebar-item">
+      <span class="si-icon">⬆️</span> Upgrade Plan
+    </a>
+    <a href="index.html" class="sidebar-item sidebar-signout">
+      <span class="si-icon">🚪</span> Sign Out
+    </a>
+
+    <!-- Close button inside sidebar -->
+    <button id="sidebarClose" style="
+      margin-top:auto;
+      background:none;border:1.5px solid #eee;
+      border-radius:10px;padding:10px;
+      font-size:13px;color:var(--muted);cursor:pointer;
+      transition:background 0.15s;
+    ">✕ Close</button>
+
+  </div>
+
+</div><!-- /phone -->
+
+<script src="js/app.js"></script>
+<script>
+  // Dark mode toggle (simple demo)
+  document.getElementById('darkModeToggle').addEventListener('click', e => {
+    e.preventDefault();
+    document.body.classList.toggle('dark');
+    const icon = e.currentTarget.querySelector('.si-icon');
+    icon.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+  });
+</script>
+</body>
+</html>

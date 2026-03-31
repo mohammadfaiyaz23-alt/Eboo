@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eboo – Welcome</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* ── Page-specific ── */
+    .hero-section {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px 24px 16px;
+    }
+
+    .hero-card {
+      width: 100%;
+      max-width: 310px;
+      height: 190px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #e0f7fa 0%, #f9fbe7 60%, #e8f5e9 100%);
+      box-shadow: 0 8px 32px rgba(77,182,172,0.18);
+      display: flex;
+      flex-wrap: wrap;
+      align-content: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 70%, rgba(77,182,172,0.12) 0%, transparent 60%);
+    }
+
+    .hero-emoji {
+      font-size: 32px;
+      animation: float 3s ease-in-out infinite;
+    }
+    .hero-emoji:nth-child(2) { animation-delay: 0.3s; }
+    .hero-emoji:nth-child(3) { animation-delay: 0.6s; }
+    .hero-emoji:nth-child(4) { animation-delay: 0.9s; }
+    .hero-emoji:nth-child(5) { animation-delay: 1.2s; }
+    .hero-emoji:nth-child(6) { animation-delay: 1.5s; }
+    .hero-emoji:nth-child(7) { animation-delay: 1.8s; }
+    .hero-emoji:nth-child(8) { animation-delay: 2.1s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-5px); }
+    }
+
+    .cta-area {
+      padding: 12px 28px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .bottom-help {
+      padding: 0 28px 28px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- Header -->
+  <div class="header">
+    <span class="logo-icon">🎓</span>
+    <h1>Eboo</h1>
+  </div>
+
+  <!-- Body -->
+  <div class="screen-body">
+
+    <div class="hero-section">
+      <div class="hero-card">
+        <span class="hero-emoji">📚</span>
+        <span class="hero-emoji">🧪</span>
+        <span class="hero-emoji">📐</span>
+        <span class="hero-emoji">💡</span>
+        <span class="hero-emoji">🎒</span>
+        <span class="hero-emoji">🖥️</span>
+        <span class="hero-emoji">✏️</span>
+        <span class="hero-emoji">🔬</span>
+      </div>
+    </div>
+
+    <div class="cta-area">
+      <a href="signup.html" class="btn btn-dark">Create Account</a>
+      <a href="signin.html" class="btn btn-dark">Sign in</a>
+    </div>
+
+    <div class="bottom-help help-text">
+      Having problem? <a href="#">get help</a>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

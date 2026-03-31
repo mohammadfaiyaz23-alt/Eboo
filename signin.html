@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eboo – Sign In</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .auth-body {
+      padding: 24px 28px 28px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .remember-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .remember-row input[type=checkbox] {
+      accent-color: var(--teal);
+      width: 16px; height: 16px;
+      cursor: pointer;
+    }
+    .remember-row label {
+      font-size: 13px;
+      color: var(--text);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- Header -->
+  <div class="header">
+    <a href="index.html" class="icon-left" title="Back">&#8592;</a>
+    <span class="logo-icon">🎓</span>
+    <h1>Eboo</h1>
+  </div>
+
+  <!-- Body -->
+  <div class="screen-body">
+    <div class="auth-body">
+
+      <div class="auth-avatar">🧑‍🎓</div>
+      <div class="auth-title">Sign in</div>
+
+      <form id="signinForm" novalidate>
+
+        <div class="field-group">
+          <input id="email" class="field-input" type="email" placeholder="Email" autocomplete="email" />
+        </div>
+
+        <div class="field-group">
+          <input id="password" class="field-input" type="password" placeholder="Password" autocomplete="current-password" />
+        </div>
+
+        <div class="remember-row">
+          <input type="checkbox" id="remember" />
+          <label for="remember">remember me</label>
+        </div>
+
+        <button type="submit" class="btn btn-dark">Sign in</button>
+      </form>
+
+      <div class="divider" style="margin-top:18px"><hr/><span>or</span><hr/></div>
+
+      <div class="social-row">
+        <button class="social-btn social-fb" title="Facebook">f</button>
+        <button class="social-btn social-ig" title="Instagram">📷</button>
+        <button class="social-btn social-x"  title="X / Twitter">✕</button>
+        <button class="social-btn social-gm" title="Gmail">📧</button>
+      </div>
+
+      <p class="help-text">
+        don't have account? <a href="signup.html">sign up</a>
+      </p>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
